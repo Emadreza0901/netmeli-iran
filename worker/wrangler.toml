@@ -1,0 +1,6 @@
+name = "iranintl-proxy"
+main = "worker.js"
+compatibility_date = "2026-12-26"
+
+# Set STREAM_ORIGIN as a secret/variable in the Cloudflare dashboard.
+# Do not commit provider credentials or private stream tokens to this file.
